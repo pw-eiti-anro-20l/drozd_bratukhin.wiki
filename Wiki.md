@@ -2,7 +2,7 @@
 
 ### 1. Otworz terminal i wpisz polecenie:
 ###### $ roscore
-###2. Otworz drugi terminal i wpisz kolejno:
+### 2. Otworz drugi terminal i wpisz kolejno:
 ###### $ cd ~/catkin_ws
 ###### $ source /opt/ros/melodic/setup.bash
 ###### $ source ./devel/setup.bash
