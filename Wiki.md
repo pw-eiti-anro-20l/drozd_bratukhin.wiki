@@ -12,3 +12,5 @@
 # PLIKI:
 -launch/turtleride.launch - uruchamia wezly a)zolwia(z zainstalowanej paczki turtlesim) oraz b)sterowania
 -scripts/talker.py - skript sterujacy zolwiem
+
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/turtle/assets/rosgraph.svg)
