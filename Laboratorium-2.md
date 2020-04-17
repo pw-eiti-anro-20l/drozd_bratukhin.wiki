@@ -1,0 +1,1 @@
+Wiki do laboratorium 2
