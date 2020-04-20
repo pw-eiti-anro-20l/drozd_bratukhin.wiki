@@ -1,1 +1,14 @@
-Wiki do laboratorium 2
+### Opis plikow zrodlowych:
+* dhparams.json - parametry dh
+* convert_dh.py - kowertor parametrow dh. Tworzy dwa pliki: urdf.yaml i sizeparams.yaml.
+* urdf.yaml - dh parametry w formie dogodnej do uzycia 
+* sizeparams.yaml - serwer parametrow rozmiarow robota
+* dynamicmodel.urdf - model dynamiczny, w ktorym stway sa ruchome
+* staticmodel.urdf - model statyczny(nieruchome stawy)
+* displaystatic.launch i displaydynamic.launch - uruchamiaja program
+### Urochomienie programu:
+* $ cd ~/catkin_ws/
+* $ source ./devel/setup.bash
+* $ roscd lab_2/src
+* $ python convert_dh.py
+* $ roslaunch lab_2 display_static.launch (albo display_dynamic.launch)
