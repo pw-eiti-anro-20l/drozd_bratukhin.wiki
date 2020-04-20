@@ -12,3 +12,7 @@
 * $ roscd lab_2/src
 * $ python convert_dh.py
 * $ roslaunch lab_2 display_static.launch (albo display_dynamic.launch)
+##### ros_graph dla modelu statycznego
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_2/assets/static.png)
+##### ros_graph dla model dynamicznego
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_2/assets/dynamic.png)
