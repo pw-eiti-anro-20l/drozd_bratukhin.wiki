@@ -6,8 +6,8 @@
 
 # Odpalenie programu
 Przygotowujemy 2 terminali wpisujac polecenie:
-* $ cd ~/catkin_ws/
-* $ source ./devel/setup.bash
+`* $ cd ~/catkin_ws/`
+`* $ source ./devel/setup.bash`
 Nastepnie w jednym odpalamy:
 $ roslaunch lab_3 display-dynamic.launch
 W drugim
