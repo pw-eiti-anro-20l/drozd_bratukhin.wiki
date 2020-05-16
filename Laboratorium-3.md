@@ -1,4 +1,4 @@
-## Opis plikow zrodlowych:
+# Opis plikow zrodlowych:
 ***
 
 * nonkdl.py - oblicza pozycje koncowki robota bez uzycia KDL
@@ -6,7 +6,7 @@
 * restrictions.json - ograniczenia poruszania sie stawow
 * nonkdl.launch, kdl.launch, kdl-nonkdl.launch - pliki odpalajace programy odpowiednio nonkdl.py, kdl.py oraz oba na raz
 
-##Odpalenie programu
+# Odpalenie programu
 ***
 
 Przygotowujemy 2 terminali wpisujac polecenie:
@@ -17,7 +17,7 @@ $ roslaunch lab_3 display-dynamic.launch
 W drugim
 $ roslaunch lab_3 kdl-nonkdl.launch
 
-##Testy:
+# Testy:
 Schemat blokowy:
 ![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_3/assets/wykres.png)
 Zmieniajac polozenie koncowki moglismy zaobserwowac, jak programy wypisywali 'Incorrect joint position' oraz mozna bylo zobaczyc, ze juz nie nadazaja za koncowka. To jest widoczne na wykresach:
