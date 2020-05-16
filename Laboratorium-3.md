@@ -1,17 +1,13 @@
 # Opis plikow zrodlowych:
-***
-
 * nonkdl.py - oblicza pozycje koncowki robota bez uzycia KDL
 * kdl.py - oblicz pozycje koncowki robota z uzyciem KDL
 * restrictions.json - ograniczenia poruszania sie stawow
 * nonkdl.launch, kdl.launch, kdl-nonkdl.launch - pliki odpalajace programy odpowiednio nonkdl.py, kdl.py oraz oba na raz
 
 # Odpalenie programu
-***
-
 Przygotowujemy 2 terminali wpisujac polecenie:
-$ cd ~/catkin_ws/
-$ source ./devel/setup.bash
+* $ cd ~/catkin_ws/
+* $ source ./devel/setup.bash
 Nastepnie w jednym odpalamy:
 $ roslaunch lab_3 display-dynamic.launch
 W drugim
