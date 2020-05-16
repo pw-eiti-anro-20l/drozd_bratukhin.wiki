@@ -21,7 +21,11 @@ W drugim
 
 # Testy:
 Schemat blokowy:
-![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_3/assets/wykres.png)
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_3/assets/rosgraph.png)
 Zmieniajac polozenie koncowki moglismy zaobserwowac, jak programy wypisywali 'Incorrect joint position' oraz mozna bylo zobaczyc, ze juz nie nadazaja za koncowka. To jest widoczne na wykresach:
 ![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_3/assets/kdlnkdl2.png)
-![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_3/assets/kdlnkdl1.png)
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_3/assets/kdlnkdl1.png)  
+Przebiegi testow:  
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_3/assets/good.png) 
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_3/assets/bad1.png) 
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_3/assets/bad2.png) 
