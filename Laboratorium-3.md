@@ -5,13 +5,19 @@
 * nonkdl.launch, kdl.launch, kdl-nonkdl.launch - pliki odpalajace programy odpowiednio nonkdl.py, kdl.py oraz oba na raz
 
 # Odpalenie programu
-Przygotowujemy 2 terminali wpisujac polecenie:
-`* $ cd ~/catkin_ws/`
-`* $ source ./devel/setup.bash`
-Nastepnie w jednym odpalamy:
-$ roslaunch lab_3 display-dynamic.launch
-W drugim
-$ roslaunch lab_3 kdl-nonkdl.launch
+Przygotowujemy 2 terminali wpisujac polecenie:  
+
+`$ cd ~/catkin_ws/`  
+
+`$ source ./devel/setup.bash`  
+
+Nastepnie w jednym odpalamy:  
+
+`$ roslaunch lab_3 display-dynamic.launch`  
+
+W drugim  
+
+`$ roslaunch lab_3 kdl-nonkdl.launch`
 
 # Testy:
 Schemat blokowy:
