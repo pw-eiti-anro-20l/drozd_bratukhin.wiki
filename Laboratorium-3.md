@@ -20,7 +20,8 @@ W drugim
 `$ roslaunch lab_3 kdl-nonkdl.launch`
 
 # Testy:
-Schemat blokowy:
+Schemat blokowy:  
+Na tym schemacie widac, ze wszystkie wiadomosci sa publikowane na osobnych tematach
 ![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_3/assets/rosgraph.png)
 Zmieniajac polozenie koncowki moglismy zaobserwowac, jak programy wypisywali 'Incorrect joint position' oraz mozna bylo zobaczyc, ze juz nie nadazaja za koncowka. To jest widoczne na wykresach:  
 Z legendy odczytujemy jaki kolor odpowiada jakiemu tematu, potem mozemy zobaczyc, jak zmiana polozenia jakiegos ze stawow wplywa na zmiane polozenia krzywych, generowanych przec wezly KDL oraz NON_KDL. Tak ze mozemy zobaczyc, jak po przekroczeniu pewnej wartosci polozenia stawoa, ich wykres nadal rosnie, natomiast wykres symulujacy polozenie staje sie linia prosta, co mowi o spelnieniu ograniczen w poruszaniu sie
