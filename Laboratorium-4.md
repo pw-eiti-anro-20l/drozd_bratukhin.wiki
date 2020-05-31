@@ -42,7 +42,9 @@ Jeśli znajdujemy wśród opcji **/jint_control_srv** albo **/oint_control_srv**
 
 ![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_4/assets/ointgraph.png)
 ## Oint:   
-Po wprowadzeniu przykładowego kwaterniona do serwisu program narysował trajektorię poruszania się. Wygląda ona następująco: 
+
+Po wprowadzeniu przykładowego kwaterniona do serwisu program narysował trajektorię poruszania się. Wygląda ona następująco:   
+
 ![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_4/assets/ointtest.png)  
 
 ![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_4/assets/oint.png)  
@@ -50,9 +52,12 @@ Po wprowadzeniu przykładowego kwaterniona do serwisu program narysował trajekt
 Widać, że układ poprawnie porusza się w przestrzeni operacyjnej i również poprawnie obraca się, przyjmując zadaną orientację.
 
 ## Jint:  
-Robot poprawnie przyjmował zadane położenie stawów, dochodząc do niego płynnie i w zadanym czasie. Przykłady:
-![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_4/assets/jinttest1.png)
-![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_4/assets/jinttest2.png)  
+Robot poprawnie przyjmował zadane położenie stawów, dochodząc do niego płynnie i w zadanym czasie. Przykłady:  
+
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_4/assets/jinttest1.png)  
+
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_4/assets/jinttest2.png)   
+ 
 Na wykresach, zgenerowanych poprzez rqt_plot można zobaczyć różnicę w działaniu interpolacji liniowej i interpolacją krzywymi sklejanymi:  
 ![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_4/assets/liniowa.png)  
 ![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_4/assets/polynomial.png)  
