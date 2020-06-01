@@ -11,4 +11,14 @@ Przygotować terminal poleceniami:
 
 Następnie odpalić  
 `$ roslaunch lab2-poprawa display-dynamic.launch`  
-# Przebiegi testów:
+# Przebiegi testów:  
+Na zrzutach poniżej widać postać robota, jak on się porusza.  
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab2-poprawa/assets/test1.png)  
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab2-poprawa/assets/test2.png)  
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab2-poprawa/assets/test3.png)  
+Wszystkie stawy mają ograniczenia zadane w pliku URDF. Schemat komunikacyjny wygląda następująco:  
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab2-poprawa/assets/graph.png)  
+Widać, że joint state publisher publikuje położenie na robot-state-publisher.  
+ Sprawdzono również działanie modelu za pomocą narzędzia rqt_plot. Przebieg wykresu jest następujący:  
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab2-poprawa/assets/plot.png)  
+Z tego wykresu jest dokładnie widać, że położenia, które zadajemy poprzez joint-state-publisher-gui jest dokładnie osiągane
