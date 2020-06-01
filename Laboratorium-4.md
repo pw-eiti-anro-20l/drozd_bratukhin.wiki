@@ -61,5 +61,12 @@ Robot poprawnie przyjmował zadane położenie stawów, dochodząc do niego pły
 Na wykresach, zgenerowanych poprzez rqt_plot można zobaczyć różnicę w działaniu interpolacji liniowej i interpolacją krzywymi sklejanymi:  
 ![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_4/assets/liniowa.png)  
 ![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_4/assets/polynomial.png)  
-Na pierwszym wykresie widać, że zadane położenie stawu jest osiągane ze stałą prędkością, natomiast na drugim położenie stawu najpierw ma dodatnie przyśpieszenie, ale po przejściu punktu środkowego - ujemne
+Na pierwszym wykresie widać, że zadane położenie stawu jest osiągane ze stałą prędkością, natomiast na drugim położenie stawu najpierw ma dodatnie przyśpieszenie, ale po przejściu punktu środkowego - ujemne  
+
+Na wykresach dla węzła _oint_ widać, że interpolacja działa poprawnie. Układ osiąga pożądane wartości.  
+Dla parametrów `'linear' 0.7 0.4 1.5 0.2 0.9 0.4 1.0` otrzymaliśmy:  
+  
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_4/assets/(0.7%2C-0.3%2C1.5%2C0.2%2C0.9%2C0.4%2C1.0)lin.png)  
+Dla parametrów `'polynomial' -0.7 1.3 0.5 0.2 0.9 0.4 1.0` otrzymano:  
+![](https://github.com/pw-eiti-anro-20l/drozd_bratukhin/blob/master/lab_4/assets/(-0.7%2C1.3%2C-0.5%2C0.2%2C0.9%2C0.4%2C1.0)pol.png)
 
